@@ -1141,6 +1141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/true-tune-27/LEETCODE_SOLUTIONS/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/true-tune-27/LEETCODE_SOLUTIONS/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1998-gcd-sort-of-an-array](https://github.com/true-tune-27/LEETCODE_SOLUTIONS/tree/master/1998-gcd-sort-of-an-array) |
+| [2076-process-restricted-friend-requests](https://github.com/true-tune-27/LEETCODE_SOLUTIONS/tree/master/2076-process-restricted-friend-requests) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -1179,4 +1180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/true-tune-27/LEETCODE_SOLUTIONS/tree/master/3934-smallest-unique-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/true-tune-27/LEETCODE_SOLUTIONS/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
